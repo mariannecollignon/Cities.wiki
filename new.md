@@ -1,1 +1,1 @@
-https://git.heroku.com/intense-tundra-81765
+intense-tundra-81765
